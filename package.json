@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "description": "An explorable 3D world in the browser, rooted in Indian traditions, that you can personalize and give to someone.",
+  "homepage": "https://ibrahimsultan.com/somewhere",
+  "author": {
+    "name": "Ibrahim Sultan",
+    "url": "https://ibrahimsultan.com/"
+  },
   "license": "MIT",
   "type": "module",
   "engines": {
